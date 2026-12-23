@@ -1,14 +1,11 @@
 ---
 tags: [t5-cockpit, stc15, esp8266, firmware, iot]
 created: 2026-12-23
-status: draft
+status: published
 aliases: [T5 Cockpit repository README]
 ---
 
 # T5 Cockpit
-
-> Created: 2026-12-23 | Status: Draft, prepared for private repository
-> Related: [[T5-Cockpit-BlackBoard]] · [[T5-Cockpit-BlackBoard-English]] · [[MOC - Engineering]]
 
 Firmware for the AI-Thinker BlackBoard T5: an STC15L2K32S2 controls the board's peripherals while an ESP8266 serves a local Wi-Fi dashboard. The original board tracks and native UART jumpers are retained; the documented hardware addition is a capacitor in parallel with C1 on the ESP supply after the MOSFET.
 
