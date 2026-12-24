@@ -9,7 +9,7 @@ aliases: [T5 Cockpit repository README]
 
 Firmware for the AI-Thinker BlackBoard T5: an STC15L2K32S2 controls the board's peripherals while an ESP8266 serves a local Wi-Fi dashboard. The original board tracks and native UART jumpers are retained; the documented hardware addition is a capacitor in parallel with C1 on the ESP supply after the MOSFET.
 
-The article and its images belong to the separate personal website, not this repository. Planned article URLs after site deployment: [English](https://ivanoliv.github.io/blog/en/blackboard-t5/) · [Português](https://ivanoliv.github.io/blog/blackboard-t5/).
+The article and its images belong to the separate personal website, not this repository. Article URLs: [English](https://ivanoliv.github.io/blog/en/blackboard-t5/) · [Português](https://ivanoliv.github.io/blog/blackboard-t5/).
 
 ## Contents
 
